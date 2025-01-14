@@ -54,3 +54,14 @@ WARNING: Using default Management key!
 Management key algorithm: AES192
 CHUID:	No data available.
 CCC: 	No data available.
+```
+Each of the applications / services on the yubikey are managed separately to allow for independent reconfiguration of the each. You can force reinitialization of your PIV setting on your yubikey by running _**ykman piv reset --force**_:
+```
+[yubico]$ ykman piv reset --force
+Resetting PIV data...
+Success! All PIV data have been cleared from the YubiKey.
+Your YubiKey now has the default PIN, PUK and Management Key:
+	PIN:	123456
+	PUK:	12345678
+	Management Key:	0102030405060708010203040506070801020304050607
+```
