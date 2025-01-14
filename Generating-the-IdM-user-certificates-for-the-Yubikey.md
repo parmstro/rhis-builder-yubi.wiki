@@ -5,9 +5,9 @@ Once you have [initialized your yubikey](https://github.com/parmstro/rhis-builde
 ##### General notes on yubikey certificate slots
 
 A YubiKey 5 holds 24, as specified in the [PIV standards document](https://csrc.nist.gov/Projects/PIV/PIV-Standards-and-Supporting-Documentation). Each of these slots is capable of holding an X.509 certificate, together with its accompanying private key. Technically these four slots are very similar, but they are used for different purposes.
-```
-Note:  The PIN policy for these slots described here are based on the PIV standard. They can be changed on the YubiKey 4 & 5. Applications which support generic backends such as PKCS#11 are unlikely to take differing PIN requirements between slots into consideration, and may prompt for a PIN even if the YubiKey does not require one.
-```
+
+> Note:  The PIN policy for these slots described here are based on the PIV standard. They can be changed on the YubiKey 4 & 5. Applications which support generic backends such as PKCS#11 are unlikely to take differing PIN requirements between slots into consideration, and may prompt for a PIN even if the YubiKey does not require one.
+
 ###### Slot9a: PIV Authentication
 This certificate and its associated private key is used to authenticate the card and the cardholder. This slot is used for things like system login. The end user PIN is required to perform any private key operations. Once the PIN has been provided successfully, multiple private key operations may be performed without additional cardholder consent.
 
