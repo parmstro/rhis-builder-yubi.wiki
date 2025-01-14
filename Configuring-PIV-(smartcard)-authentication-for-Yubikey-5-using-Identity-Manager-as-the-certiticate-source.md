@@ -1,0 +1,1 @@
+Configuring PIV (smartcard) authentication for Yubikey 5 using Identity Manager as the certiticate source
