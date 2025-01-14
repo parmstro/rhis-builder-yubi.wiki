@@ -13,10 +13,9 @@ We will then cover configuring the variables and using the ansible code to perfo
 
 #### Initializing the PIV configuration of the Yubikey
 
-The main application that we use for configuring yubikey on RHEL is _**ykman**_. Yak-Man is a commandline tool from the EPEL repository that allows configuring all of the features of your ubikey and allows for scripting. Install it using:
-
+The main application that we use for configuring yubikey on RHEL is _**ykman**_. Yak-Man is a commandline tool from the EPEL repository that allows configuring all of the features of your ubikey and allows for scripting. It is provided by the python3-yubikey-manager package. Enable your required version of EPEL and then run the following:
 ```
-dnf -y yubikey-manager
+dnf -y python-yubikey-manager
 ```
 Running the following command with your yubikey inserted should give you a listing of the current state of the various applications / services on your yubikey.
 
