@@ -14,3 +14,18 @@ This certificate and its associated private key is used to authenticate the card
 For more detail on support slots and usage, please see the [Yubico PIV Certificate slots documentation](https://developers.yubico.com/PIV/Introduction/Certificate_slots.html)
 
 ##### Generating the IdM certificates
+
+We can use the existing IECUserRoles certificate profile in Identity Manager to create a certificate that will be used for authentication of the user. If the IECUserRoles profile does not meet your security needs, Identity Manager provides the ability to load additional certificate profiles for your use case. The complete set of standard profiles for dogtag CA can be found on the [dogtag github](https://github.com/dogtagpki/pki/tree/master/base/ca/shared/profiles/ca)
+
+We will follow the basic documented process for generating a user certificate.
+Create a temporary certificate database in a secure location for the certificate generation operations. Consider a restricted access server that can communicate with an IdM Replica. 
+```
+# mkdir ~/certdb/
+# certutil -N -d ~/certdb/
+Enter a password which will be used to encrypt your keys.
+The password should be at least 8 characters long,
+and should contain at least one non-alphabetic character.
+
+Enter new password:
+Re-enter password:
+```
