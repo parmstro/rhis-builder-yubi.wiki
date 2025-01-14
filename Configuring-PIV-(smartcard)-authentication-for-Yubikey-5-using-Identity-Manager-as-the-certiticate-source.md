@@ -55,7 +55,7 @@ Management key algorithm: AES192
 CHUID:	No data available.
 CCC: 	No data available.
 ```
-Each of the applications / services on the yubikey are managed separately to allow for independent reconfiguration of the each. You can force reinitialization of your PIV setting on your yubikey by running _**ykman piv reset --force**_:
+Each of the applications / services on the yubikey are managed separately to allow for independent reconfiguration of the each. You can force a reset of the PIV setting on your yubikey by running _**ykman piv reset --force**_:
 ```
 [yubico]$ ykman piv reset --force
 Resetting PIV data...
@@ -65,3 +65,13 @@ Your YubiKey now has the default PIN, PUK and Management Key:
 	PUK:	12345678
 	Management Key:	0102030405060708010203040506070801020304050607
 ```
+#### Initialize the yubikey
+To initialize PIV on the yubikey create the Cardholder Unique Identifier (CHUID) and the Cardholder Capability Container (CCC) by running the following commands.
+```
+ykman piv objects generate chuid
+ykman piv objects generate ccc
+```
+
+Congratulations you can now start to create the private keys and certificates for your PIV authentication.
+
+Next: [Generating the IdM user certificates for the Yubikey](https://github.com/parmstro/rhis-builder-yubi/wiki/Generating-the-IdM-user-certificates-for-the-Yubikey)
