@@ -17,3 +17,4 @@ For more detail on support slots and usage, please see the [Yubico PIV Certifica
 
 There is a basic template provided in Identity Management for creating user certificates. This certificate profile does not have all of the authorized uses that we require for generating our certificate. To ensure that we have a proper template for generating a certificate for the yubikey. You can export the EICUserRoles profile from IdM and modify it to your requirements or us the caRSAUserCertSmartCard.cfg in the repo for a starting point.
 
+
