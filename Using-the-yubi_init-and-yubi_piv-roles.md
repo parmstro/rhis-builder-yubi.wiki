@@ -37,6 +37,9 @@ generic_user.yml
 - this is an example file that contains the setting particular to the user we are creating the yubikey for.
 - you normally will not include this file in the group_vars directory, rather you will use the run_role.yml playbooks ability to include a variable file from secure directory.
 
+***
+
 **yubi_init role** - initialize the yubikey to factory defaults
+
 **yubi_piv role** - provisions a yubikey for smartcard authentication with IdM for the specified user and stores the configuration.
 
