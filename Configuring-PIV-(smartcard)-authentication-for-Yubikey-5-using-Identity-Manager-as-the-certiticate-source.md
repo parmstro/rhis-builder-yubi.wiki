@@ -2,9 +2,9 @@
 
 In this section we will cover the manual procedures for:
 * initializing the PIV configuration of the Yubikey
-* generating the user certificates for the Yubikey as a user and as an administrator.
 * configuring Identity Manager servers for use with smartcards
 * configuring Identity Manager clients for use with smartcards
+* generating the user certificates for the Yubikey
 * load the required configuration into the PIV configuration on the yubikey
 * testing the yubikey
 * additional considerations
@@ -74,4 +74,4 @@ ykman piv objects generate ccc
 
 Congratulations you can now start to create the private keys and certificates for your PIV authentication.
 
-**Next:** [Generating the IdM user certificates for the Yubikey](https://github.com/parmstro/rhis-builder-yubi/wiki/Generating-the-IdM-user-certificates-for-the-Yubikey)
+**Next:** [Configuring Identity Management Clients for SmartCard Authentication](https://github.com/parmstro/rhis-builder-yubi/wiki/Configuring-Identity-Management-Clients-for-SmartCard-Authentication)
