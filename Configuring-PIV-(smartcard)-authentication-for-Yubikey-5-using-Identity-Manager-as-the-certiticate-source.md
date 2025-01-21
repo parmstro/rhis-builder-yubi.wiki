@@ -74,4 +74,4 @@ ykman piv objects generate ccc
 
 Congratulations you can now start to create the private keys and certificates for your PIV authentication.
 
-**Next:** [Configuring Identity Management Clients for SmartCard Authentication](https://github.com/parmstro/rhis-builder-yubi/wiki/Configuring-Identity-Management-Clients-for-SmartCard-Authentication)
+**Next:** [Configuring Identity Management Servers for SmartCard Authentication](https://github.com/parmstro/rhis-builder-yubi/wiki/Configuring-Identity-Management-Servers-for-SmartCard-Authentication)
