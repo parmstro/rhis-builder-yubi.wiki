@@ -139,3 +139,4 @@ Looks Good!
 
 Now configure IdM to allow your user to log in using a smart card.
 
+**Next:** [Configure IdM user to log in with PKINIT](https://github.com/parmstro/rhis-builder-yubi/wiki/Configure-IdM-user-to-log-in-with-PKINIT)
