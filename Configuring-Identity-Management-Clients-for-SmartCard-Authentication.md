@@ -22,4 +22,4 @@ chmod +x config-client-for-smart-card-auth.sh
 # You need to run the script as root
 ```
 
-Next: 
+Next: [Configuring PIV (smartcard) authentication for Yubikey 5 using Identity Manager as the certiticate source](https://github.com/parmstro/rhis-builder-yubi/wiki/Configuring-PIV-(smartcard)-authentication-for-Yubikey-5-using-Identity-Manager-as-the-certiticate-source)
