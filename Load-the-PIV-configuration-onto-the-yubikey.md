@@ -120,7 +120,7 @@ SSSD nss user lookup result:
  - user name: idm_user
  - user id: 110400042
  - group id: 110400042
- - gecos: Ivan Dana MacCleod 
+ - gecos: Ivan Dana MacLeod 
  - home directory: /home/idm_user
  - shell: /bin/bash
 
