@@ -7,3 +7,5 @@ Log into your IdM Server and select the imd_user user from the list. Modify the 
 Then click save.
 
 You should now be prompted for a PIN on login when you insert your yubikey.
+
+**Next:** [Using the yubi_init and yubi_piv roles](https://github.com/parmstro/rhis-builder-yubi/wiki/Using-the-yubi_init-and-yubi_piv-roles)
