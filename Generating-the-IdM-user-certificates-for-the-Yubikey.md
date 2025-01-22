@@ -49,6 +49,7 @@ This should function as a good starting point.
 ##### Prerequisites
 
 * You should have configured your IdM Servers for working with SmartCards.
+* You should have configured your IdM Clients for working with SmartCards.
 * You have a yubikey5 (mileage varies with older yubikeys)
 * You should have initialized your yubikey PIV application slots to factory defaults.
 * To generate the certificate you must be authenticated by IdM (use kinit)
